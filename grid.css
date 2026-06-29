@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans';
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cont{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(211, 227, 232);
+    gap: 2em;
+    justify-content: center;
+    align-items: center;
+}
+.gridd{
+    width: 60%;
+    height: 83vh;
+    display: grid;
+    gap: 0.5em;
+    grid-template-rows: 25vh 13vh 15vh 25vh;
+    grid-template-columns: repeat(4, 24.68%);
+}
+.cream{
+    background-color: hsl(31, 66%, 93%);
+    border-radius: 10px;
+    padding: 4%;
+    padding-left: 8%;
+    flex-direction: column;
+    gap: 1.2em;
+}
+.light-purple{
+    background-color: hsl(254, 88%, 90%);
+    border-radius: 10px;
+}
+.yellow{
+    background-color: hsl(39, 100%, 71%);
+    border-radius: 10px;
+}
+.white{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+}
+.purple{
+    background-color: hsl(256, 67%, 59%);
+    border-radius: 10px;
+}
+.col-span{
+    grid-column: span 2;
+}
+.row-span3{
+    grid-row: span 3;
+}
+.row-span3{
+    grid-row: span 3;
+}
+.row-span{
+    grid-row: span 2;
+}
+.text{
+    font-size: 2em;
+    line-height: 27px;
+    /* background-color: red; */
+}
+.pur{
+    color: hsl(256, 67%, 59%);
+}
+.create{
+    /* background-color: yellowgreen; */
+    width: 90%;
+    height: 10vh;
+}
+.create2{
+    /* background-color: yellowgreen; */
+    width: 100%;
+    height: 22vh;
+}
+.cream2{
+    /* padding: 2%; */
+    background-color: hsl(39, 100%, 71%);
+    border-radius: 10px;
+    flex-direction: column;
+    gap: 1.2em;
+    justify-content: center;
+}
+.text2{
+    width: 5em;
+    font-size: 1.7em;
+    line-height: 22px;
+    /* background-color: red; */
+}
+.cimg{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.bigh3{
+    text-align: center;
+    color: white;
+    width: 70%;
+    font-size: 2em;
+}
+.syelow{
+    color: hsl(39, 100%, 71%);
+}
+.ital{
+    font-style: italic;
+}
+.ten{
+    flex-direction: column;
+    gap: 0.3em;
+}
+.stsars{
+    /* padding: 2%; */
+    /* background-color: hsl(39, 100%, 71%); */
+    width: 60%;
+    height: 4vh;
+}
+.mid{
+    flex-direction: column;
+    gap: 0.6em;
+}
+.mid3{
+    background-color: red;
+    width: 80%;
+    height: 9vh;
+}
+.midd3{
+    width: 100%;
+    height: 100%;
+}
+.mid33{
+    /* background-color: red; */
+    width: 80%;
+    height: 17vh;
+    font-size: 1.49em;
+}
+
+.cimg, .five{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.create4{
+    /* background-color: yellow; */
+    width: 80%;
+    height: 30vh;
+}
+.create5{
+    background-color: red;
+    width: 90%;
+    height: 10vh;
+}
+.cimgp{
+    width: 100%;
+    height: 100%;
+}
+.cimgp5{
+    width: 100%;
+    height: 100%;
+    /* background-color: yellow; */
+}
+.four{
+    color: white;
+}
+.text3{
+    width: 7em;
+    font-size: 1.2em;
+    line-height: 22px;
+    /* background-color: red; */
+}
+.text5{
+    width: 5em;
+    font-size: 1.7em;
+    line-height: 22px;
+    /* background-color: red; */
+}
+.text31{
+    width: 12em;
+    font-size: 0.8em;
+    line-height: 20px;
+    /* background-color: red; */
+}
+.fifth{
+    padding: 8% 8% 0 8%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1em;
+}
+.sm{
+    flex-direction: column;
+    gap: 1em;
+}
+.facess{
+    flex-direction: column;
+}
+.faces{
+    /* background-color: red; */
+    width: 85%;
+    height: 10vh;
+}
+.lefts{
+    text-align: left;
+    font-size: 3.2em;
+}
+.growth{
+    width: 100%;
+    height: 100%;
+    transform: scale(0.8);
+}
+.lastt{
+    gap: 1em;
+}
+.last1{
+    /* background-color: red; */
+    width: 40%;
+    height: 90%;
+}
+.last{
+    /* background-color: red; */
+    width: 40%;
+    height: 85%;
+}
+.lgrowth{
+    width: 100%;
+    height: 100%;
+}
+.laspp{
+    font-size: 1.5em;
+    color: white;
+}
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
