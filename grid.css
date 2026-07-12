@@ -281,7 +281,6 @@
   
 .main{
     min-height: 120vh; 
-    background-color: black;
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: auto;
